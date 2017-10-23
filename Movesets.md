@@ -13,9 +13,11 @@ Idle | L (hold) | Concentrate until lore screen opens
 Idle | R | Toggle HUD
 Idle | Start | Pause
 Idle | Z | Move camera behind Rayman, if possible, locking onto closest target, if applicable
-Airborne | A | Toggle helicopter for slowfall / flight (auto-disengages upon landing)
+Airborne | A | Toggle helicopter for slowfall (flight in SoRaL-B), auto-disengages upon landing
 In menu | Start | Unpause (if paused)
 Dialog open | A | Progress past dialogues marked with blue arrows (the important parts)
+Ledge-grabbing | A | Leap up over the ledge
+Ledge-grabbing | Analog △/▽/◁/▷ | Let go and fall (where analog stick direction is away from the ledge, relative to the camera)
 In HoD | Analog △/▽/◁/▷ | Move the glowing indicator along the lines connecting levels
 In HoD | A | Enter currently selected level
 In HoD | Start | Return to Main Menu+
