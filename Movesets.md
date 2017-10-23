@@ -30,3 +30,6 @@ Riding plum | B | Shoot, propelling yourself in the opposite direction
 Riding rail-chair | Analog L/R | Rotate CCW/CW around the rail
 Piloting skyboat | Analog L/R | Yaw ship left/right
 Piloting skyboat | Analog U/D | Pitch ship down/up (i.e. Y-inverted steering)
+Riding flying shell | Analog U/D | Pitch shell down/up (i.e. Y-inverted steering)
+Riding flying shell | Analog L/R | Yaw+roll shell left/right (with a more pronounced banking effect than an IRL plane)
+Riding flying shell | Z (hold) + Analog L/R | Roll shell CCW/CW
