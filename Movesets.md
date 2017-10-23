@@ -8,7 +8,7 @@ Idle | B | Fire (strength depends on progress and whether or not you have gold f
 Idle | B (hold) | Charge shot (if unlocked)
 Idle | C-△ (hold) | Move camera into the back of Rayman's head, allowing you to see through his eyes somehow
 Idle | C-▽ | Move camera behind / in line with Rayman, if possible
-Idle | C-◁/▷ | Rotate camera CW/CCW around Rayman (from above) while held, if possible
+Idle | C-◁/▷ (hold) | Rotate camera CW/CCW around Rayman (from above), if possible
 Idle | L (hold) | Concentrate until lore screen opens
 Idle | R | Toggle HUD
 Idle | Start | Pause
