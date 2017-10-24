@@ -8,8 +8,8 @@ Colour change for emphasis is represented with **bold**. Specially-formatted or 
 1. [AtB: Aboard the Buccaneer](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#atb-aboard-the-buccaneer) (really? it's right below this...)
 2. [WoL: Woods of Light](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#wol-woods-of-light)
 3. [HoD: Hall of Doors (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#hod-hall-of-doors-first-visit)
-4. ~~[FG: The Fairy Glade (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#fg-the-fairy-glade-first-visit)~~
-4. ~~[MoA: The Marshes of Awakening (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#moa-the-marshes-of-awakening-first-visit)~~
+4. [FG: The Fairy Glade (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#fg-the-fairy-glade-first-visit)
+5. ~~[MoA: The Marshes of Awakening (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#moa-the-marshes-of-awakening-first-visit)~~
 
 
 
@@ -262,9 +262,52 @@ Murphy | and press `A` to jump. |
 Murphy | Now, hurry and rescue | **Ly**!
 Murphy | She is being held in | the **Fairy Glade**.
 
-### WoL, Murphy stone #1 (WoL Stone0), English
+### HoD, Murphy stone #1 (HoD Stone0), English
 All: ◰
 
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Murphy | Move the lum with `Analog` | and press `A` to jump.
+
+## FG: The Fairy Glade (first visit)
+### FG, Murphy incidental dialogue #1 (FG Dia0), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Murphy | To swim, use `Analog`. | To dive, press `Z`. | To resurface, press `A`.
+
+### FG, Murphy stone #1 (FG Stone0), English
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | Grab the blue lums. | They're full of air.
+
+### FG, Murphy stone #2 (FG Stone1), English
+All: ◰
+
+Speaker | Line #1
+--:|--:
+Murphy | Swimming not advised.
+
+### FG, Murphy stone #3 (FG Stone2), English
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | If you need energy, | collect some red lums.
+
+### FG, Globox's children's incidental dialogue #1 (FG Dia1), English
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Kids | Hurry up, Rayman! We | want our daddy back!
+
+### FG, Murphy stone #4 (FG Stone3), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Murphy | Grab the green lums. If | you die, you'll reappear | where you last took one.
