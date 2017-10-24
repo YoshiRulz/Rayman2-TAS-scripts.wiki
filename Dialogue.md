@@ -261,3 +261,10 @@ Murphy | Use `Analog` to place the lum on | the door of your choice. [sic]
 Murphy | and press `A` to jump. |
 Murphy | Now, hurry and rescue | **Ly**!
 Murphy | She is being held in | the **Fairy Glade**.
+
+### WoL, Murphy stone #1 (WoL Stone0), English
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | Move the lum with `Analog` | and press `A` to jump.
