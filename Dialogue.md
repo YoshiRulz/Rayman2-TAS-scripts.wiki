@@ -61,7 +61,7 @@ Speaker | Line 1
 --:|:--
 Rayman | `<"GLOOBOOX!" [sic] in large text>`
 
-## WoL Murphy encounter (WoL Dia0), English U
+## WoL Murphy encounter #1 (WoL Dia0), English U
 ◰ | Speaker | ▷ | Line 1 | Line 2
 --:|--:|--:|--:|:--
 ◰ | Murphy | ▷ | Hi, Rayman! Glad to see | that you escaped!
@@ -81,3 +81,52 @@ Rayman | `<"GLOOBOOX!" [sic] in large text>`
 
 ## WoL Murphy summon #1 (WoL Murf0), English U
 Identical to WoL Dia0.
+
+## WoL Murphy encounter #2 (WoL Dia1), English U
+◰ | Speaker | Line 1 | Line 2 | Line 3
+--:|--:|--:|:--|:--
+◰ | Murphy | ▷ | Great! you have just | smashed a Pirate cage.
+◰ | Murphy | ▷ | Destroy lots of them, | they're full of energy.
+◰ | Murphy | ▷ | What's more, you see that | bright sphere there?
+◰ | Murphy | ▷ | That's a yellow lum. | Gather a lot of them.
+◰ | Murphy | ▷ | They'll give you access | to secret places.
+◰ | Murphy | ▷ | And they'll teach you all | the secrets of the world.
+◰ | Murphy | ▷ | Take the lum and hold `L` | down, you'll see...
+
+## WoL Murphy stone #2 (WoL Stone1), English U
+◰ | Speaker | Line 1 | Line 2
+--:|--:|--:|:--
+◰ | Murphy | You can point the camera | with `Z`, `C△`, `C▷`, `C▽` and `C◁`.
+
+## WoL Murphy stone #3 (WoL Stone2), English U
+◰ | Speaker | Line 1 | Line 2 | Line 3
+--:|--:|--:|:--|:--
+◰ | Murphy | Yellow lums are very | important. If you want | to know why, press `L`.
+
+## WoL Murphy stone #4 (WoL Stone3), English U
+◰ | Speaker | Line 1 | Line 2
+--:|--:|--:|:--
+◰ | Murphy | Hang on to the walls | whenever you can.
+
+## WoL Murphy stone #5 (WoL Stone4), English U
+◰ | Speaker | Line 1 | Line 2 | Line 3
+--:|--:|--:|:--|:--
+◰ | Murphy | In mid-air, press `A` to | start the helicopter and | press `A` again to stop it.
+
+## WoL Murphy stone #6 (WoL Stone5), English U
+◰ | Speaker | Line 1 | Line 2 | Line 3
+--:|--:|--:|:--|:--
+◰ | Murphy | In mid-air, press `A` to | start the helicopter and | press `A` again to stop it.
+
+## WoL Murphy encounter #3 (WoL Dia2), English U
+◰ | Speaker | ▷ | Line 1 | Line 2 | Line 3
+--:|--:|--:|--:|:--|:--
+◰ | Murphy | ▷ | I'll bet you'd like to | know how to climb... | You see these two walls?
+◰ | Murphy | ▷ | Go stand between them. Press `A` to jump and | `A` again to grab on.
+◰ | Murphy | ▷ | Repeat this maneuvre | until you have reached | the very top.
+◰ | Murphy | ▷ | I'll bet you'd like to | know how to climb... | You see these two walls?
+
+## WoL Murphy stone #6 (WoL Stone5), English U
+◰ | Speaker | Line 1 | Line 2 | Line 3
+--:|--:|--:|:--|:--
+◰ | Murphy | To climb up between two | walls, press `A` | repeatedly. Try it.
