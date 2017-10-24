@@ -4,6 +4,15 @@ Typos / grammatical mistakes have been left in, but capitalization has been adde
 Colour change for emphasis is represented with **bold**. Specially-formatted or animated text is `<described>` within code tags.  
 "Float" refers not to literal floating or to the number format, but to text position. "◰" indicates the speaker's avatar is displayed. "▷" indicates the dialogue requires pressing `A` to progress (shown in-game as a blue arrow).
 
+## Jump to level
+1. [AtB: Aboard the Buccaneer](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#atb-aboard-the-buccaneer) (really? it's right below this...)
+2. [WoL: Woods of Light](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#wol-woods-of-light)
+3. [HoD: Hall of Doors (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#hod-hall-of-doors-first-visit)
+4. ~~[FG: The Fairy Glade (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#fg-the-fairy-glade-first-visit)~~
+4. ~~[MoA: The Marshes of Awakening (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#moa-the-marshes-of-awakening-first-visit)~~
+
+
+
 ## AtB: Aboard the Buccaneer
 ### Opening sequence (AtB Cuts0), English
 Speaker | Line #1 | Line #2 | Line #3
@@ -62,6 +71,8 @@ Rayman | OOOOOOOOAAAAAAAAAAAAH !!
 Speaker | Line #1
 --:|:--
 Rayman | **`<"GLOOBOOX!" [sic] in large text>`**
+
+
 
 ## WoL: Woods of Light
 ### WoL, Murphy encounter #1 (WoL Dia0), English
@@ -235,3 +246,18 @@ Teensie #2 | ▷ | The hall is a magic place. It | leads to many other worlds.
 Teensie #2 || Only the **Teensies** know | how to get there.
 Teensie #2 || The passage requires **5 lums**, | but I see that you have them.
 Teensie #2 || Prepare yourself for a great | journey...
+
+
+
+## HoD: Hall of Doors (first visit)
+### HoD, Murphy encounter #1 (HoD Dia0), English
+All: ◰ ▷
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | Rayman, you are now in | **the Hall of Doors**.
+Murphy | From here, you may enter | many new worlds.
+Murphy | Use `Analog` to place the lum on | the door of your choice. [sic]
+Murphy | and press `A` to jump. |
+Murphy | Now, hurry and rescue | **Ly**!
+Murphy | She is being held in | the **Fairy Glade**.
