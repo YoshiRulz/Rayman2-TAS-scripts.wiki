@@ -4,12 +4,21 @@ Typos / grammatical mistakes have been left in, but capitalization has been adde
 Colour change for emphasis is represented with **bold**. Specially-formatted or animated text is `<described>` within code tags.  
 "Float" refers not to literal floating or to the number format, but to text position. "◰" indicates the speaker's avatar is displayed. "▷" indicates the dialogue requires pressing `A` to progress (shown in-game as a blue arrow).
 
+The numbering of cuts/dialogues is not final in any way. It couldn't be less final, at this stage, so descriptions + opening lines are still the best way to identify them.
+
 ## Jump to level
 1. [AtB: Aboard the Buccaneer](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#atb-aboard-the-buccaneer) (really? it's right below this...)
 2. [WoL: Woods of Light](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#wol-woods-of-light)
 3. [HoD: Hall of Doors (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#hod-hall-of-doors-first-visit)
 4. [FG: The Fairy Glade (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#fg-the-fairy-glade-first-visit)
 5. ~~[MoA: The Marshes of Awakening (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#moa-the-marshes-of-awakening-first-visit)~~
+6. ~~[Bonus Stage](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#bonus-stage)~~
+7. ~~[The Bayou](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#the-bayou)~~
+8. ~~[Lyfe: The Walk of Life](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#lyfe-the-walk-of-life)~~
+9. ~~[SoWaI: The Sanctuary of Water and Ice](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#sowai-the-sanctuary-of-water-and-ice)~~
+10. ~~[MH: The Menhir Hills (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#mh-the-menhir-hills-first-visit)~~
+11. ~~[MoA: The Marshes of Awakening (second visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#moa-the-marshes-of-awakening-second-visit)~~
+12. ~~[CoBD: The Cave of Bad Dreams](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#cobd-the-cave-of-bad-dreams)~~
 
 
 
@@ -311,3 +320,86 @@ All: ◰
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | Grab the green lums. If | you die, you'll reappear | where you last took one.
+
+### Murphy stone #5 (FG Stone4), English
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | Look at this web. You | can grab onto it.
+
+### Murphy encounter #1 (FG Dia2), English
+All: ◰ ▷
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | Careful, there are lots | of pirates in the area.
+Murphy | There's a good chance | you'll have to fight one!
+Murphy | To move around during | combat, press `Z` [sic]
+Murphy | This will allow you to | keep your enemy targeted
+Murphy | and make it easier to | avoid his shots.
+
+### Murphy stone #6 (FG Stone5), English
+Summon repeats Dia2.  
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | To move around during | combat, press `Z` [sic]
+
+### Murphy stone #7 (FG Stone6), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Murphy | To grab the powder keg, | place yourself in front | of it, and release `Analog`.
+
+### Ly's incidental dialogue #1 (FG Dia3), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Ly | Free me, Rayman! | Find the machine | and destroy it!
+
+### Murphy stone #8 (FG Stone7), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Murphy | To throw it high, | press `A`. To throw it | forward, press `B`.
+
+### Freeing Ly (FG Dia4), English
+Speaker | ▷ | Line #1 | Line #2
+--:|--:|--:|:--
+Rayman | ▷ | **Ly**... are you O.K? |
+Ly | ▷ | Oh, **Rayman** at last... I was | afraid **Globox** had failed.
+Rayman | ▷ | He gave me the **silver lum**. | But, we got separated.
+Rayman | ▷ | I need to find him and | get rid of the Pirates.
+Rayman | ▷ | But, to do that, I'll need | all of my powers...
+Ly | ▷ | I am too weak to give you | back all your powers.
+Ly | ▷ | They broke the primordial | energy core into **1000 lums**.
+Ly | ▷ | and combining the energy has | become very difficult.
+Ly | ▷ | But, there may be | another solution...
+Ly | ▷ | Have you ever heard of | **Polokus**?
+Rayman || Umm...no |
+Ly | ▷ | He's the spirit of the world. | His power are immense.
+Ly | ▷ | He could help you defeat | the Pirates.
+Ly | ▷ | Unfortunately, he has been | secluded for many years.
+Ly | ▷ | But there is a legend which | says he could be awakened.
+Ly | ▷ | If you reunite the **4 masks**... |
+Rayman | ▷ | The **4 masks**? |
+Ly | ▷ | These masks are magical | and very powerful.
+Ly | ▷ | They are hidden in secret | and mysterious places.
+Ly | ▷ | Find them, **Rayman**! It's | our only hope.
+Ly | ▷ | I'll help you by giving you | all the energy I've gathered.
+|||
+Rayman || **`<"YAAAHOOOO!" in large, white text>`** |
+Ly || Good luck, **Rayman**! |
+Ly | ▷  | Now you can grab onto | the **purple lums**.
+
+### Ly's incidental dialogue #2 (FG Dia5), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Ly | To grab onto the purple | lums, shoot them. | To let go, press `A`.
