@@ -307,7 +307,7 @@ Speaker | Line #1 | Line #2
 --:|--:|:--
 Murphy | If you need energy, | collect some red lums.
 
-### Globox's children's incidental dialogue #1 (FG Dia1), English
+### Globox's children's incidental dialogue (FG Dia1), English
 All: ◰
 
 Speaker | Line #1 | Line #2
@@ -403,3 +403,26 @@ All: ◰
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Ly | To grab onto the purple | lums, shoot them. | To let go, press `A`.
+
+### Murphy encounter #2 (FG Dia6), English
+All: ◰ ▷
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | You see these air | currents, Rayman?
+Murphy | Activate your helicopter | in them and you'll fly.
+
+### Murphy stone #6 (FG Stone5), English
+Summon repeats Dia6.  
+All: ◰
+
+Speaker | Line #1 | Line #2
+--:|--:|:--
+Murphy | Activate your helicopter | in them and you'll fly.
+
+### Teensie incidental dialogue (FG Dia7), English
+All: ◰
+
+Speaker | Line #1 | Line #2 | Line #3
+--:|--:|:--|:--
+Teensie | Break the cages. Their | energy will make you | less vulnerable.
