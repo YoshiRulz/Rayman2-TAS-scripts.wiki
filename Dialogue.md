@@ -67,15 +67,15 @@ Speaker | Line #1
 --:|:--
 Rayman | OOOOOOOOAAAAAAAAAAAAH !!
 
+
+
+## WoL: Woods of Light
 ### Pre-WoL sequence, continued (WoL Cuts0), English
 Speaker | Line #1
 --:|:--
 Rayman | **`<"GLOOBOOX!" [sic] in large text>`**
 
-
-
-## WoL: Woods of Light
-### WoL, Murphy encounter #1 (WoL Dia0), English
+### Murphy encounter #1 (WoL Dia0), English
 All: ◰ ▷
 
 Speaker | Line #1 | Line #2
@@ -90,7 +90,7 @@ Murphy | If my advice sounds | confusing,
 Murphy | stay next to the stone and | keep `B` pressed,
 Murphy | I will appear and repeat | the instructions.
 
-### WoL, Murphy stone #1 (WoL Stone0), English
+### Murphy stone #1 (WoL Stone0), English
 Summon repeats Dia0.  
 All: ◰
 
@@ -98,7 +98,7 @@ Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | Press `A` to jump. Press `B` | to shoot. Keep `B` pressed | and I will return.
 
-### WoL, Murphy encounter #2 (WoL Dia1), English
+### Murphy encounter #2 (WoL Dia1), English
 All: ◰ ▷
 
 Speaker | Line #1 | Line #2
@@ -111,42 +111,42 @@ Murphy | They'll give you access | to secret places.
 Murphy | And they'll teach you all | the secrets of the world.
 Murphy | Take the lum and hold `L` | down, you'll see...
 
-### WoL, Murphy stone #2 (WoL Stone1), English
+### Murphy stone #2 (WoL Stone1), English
 All: ◰
 
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Murphy | You can point the camera | with `Z`, `C△`, `C▷`, `C▽` and `C◁`.
 
-### WoL, Murphy stone #3 (WoL Stone2), English
+### Murphy stone #3 (WoL Stone2), English
 All: ◰
 
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | Yellow lums are very | important. If you want | to know why, press `L`.
 
-### WoL, Murphy stone #4 (WoL Stone3), English
+### Murphy stone #4 (WoL Stone3), English
 All: ◰
 
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Murphy | Hang on to the walls | whenever you can.
 
-### WoL, Murphy stone #5 (WoL Stone4), English
+### Murphy stone #5 (WoL Stone4), English
 All: ◰
 
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | In mid-air, press `A` to | start the helicopter and | press `A` again to stop it.
 
-### WoL, Murphy stone #6 (WoL Stone5), English
+### Murphy stone #6 (WoL Stone5), English
 All: ◰
 
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | In mid-air, press `A` to | start the helicopter and | press `A` again to stop it.
 
-### WoL, Globox's children encounter (WoL Dia2), English
+### Globox's children encounter (WoL Dia2), English
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Kids | Daddy saved **Rayman**! | Where's Daddy?
@@ -162,7 +162,7 @@ Kids | The mean old Pirates took **Ly** | over there!
 Rayman | Hmmmm... |
 Rayman | I've got to set her free! |
 
-### WoL, Murphy encounter #3 (WoL Dia3), English
+### Murphy encounter #3 (WoL Dia3), English
 All: ◰ ▷
 
 Speaker | Line #1 | Line #2 | Line #3
@@ -171,7 +171,7 @@ Murphy | I'll bet you'd like to | know how to climb... | You see these two walls
 Murphy | Go stand between them. Press `A` to jump and | `A` again to grab on.
 Murphy | Repeat this maneuvre | until you have reached | the very top.
 
-### WoL, Murphy stone #7 (WoL Stone6), English
+### Murphy stone #7 (WoL Stone6), English
 Summon repeats Dia3.  
 All: ◰
 
@@ -179,7 +179,7 @@ Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | To climb up between two | walls, press `A` | repeatedly. Try it.
 
-### WoL, Teensies encounter w/ <5 lums (WoL Dia4), English
+### Teensies encounter w/ <5 lums (WoL Dia4), English
 Speaker | ▷ | Line #1 | Line #2
 --:|--:|--:|:--
 Teensie #1 || Splendid, **Rayman**! | I'm King of the **Teensies**, [sic]
@@ -206,20 +206,20 @@ Teensie #2 || Sadly, the passage requires **5** | **lums**, and you don't have *
 Rayman || Yes, I still need **`<remainder (mechanics unknown)>`**. |
 Teensie #2 || Come back later | [sic]
 
-### WoL, Teensies encounter, return w/ <5 lums (WoL Dia5), English
+### Teensies encounter, return w/ <5 lums (WoL Dia5), English
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Teensie #2 | You need **5 lums** to enter, | and you are still missing **`<remainder (mechanics unknown)>`**.
 Teensie #2 | Come back when you've got | enough!
 
-### WoL, Teensies encounter, return w/ 5 lums (WoL Dia6), English
+### Teensies encounter, return w/ 5 lums (WoL Dia6), English
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Teensie #2 | Splendid, **Rayman**! You have | found the **5 lums**!
 Teensie #2 | Now we can take you | to the **Hall of Doors**...
 Teensie #2 | Where you'll find the | entrance to the **Fairy Glade**.
 
-### WoL, Teensies encounter w/ 5 lums (WoL Dia7), English
+### Teensies encounter w/ 5 lums (WoL Dia7), English
 Identical to Dia4 until the 21st set of dialogue ("Sadly, the passage requires [...]").
 
 Speaker | ▷ | Line #1 | Line #2
@@ -250,7 +250,7 @@ Teensie #2 || Prepare yourself for a great | journey...
 
 
 ## HoD: Hall of Doors (first visit)
-### HoD, Murphy encounter #1 (HoD Dia0), English
+### Murphy encounter #1 (HoD Dia0), English
 All: ◰ ▷
 
 Speaker | Line #1 | Line #2
@@ -262,7 +262,7 @@ Murphy | and press `A` to jump. |
 Murphy | Now, hurry and rescue | **Ly**!
 Murphy | She is being held in | the **Fairy Glade**.
 
-### HoD, Murphy stone #1 (HoD Stone0), English
+### Murphy stone #1 (HoD Stone0), English
 All: ◰
 
 Speaker | Line #1 | Line #2
@@ -270,42 +270,42 @@ Speaker | Line #1 | Line #2
 Murphy | Move the lum with `Analog` | and press `A` to jump.
 
 ## FG: The Fairy Glade (first visit)
-### FG, Murphy incidental dialogue #1 (FG Dia0), English
+### Murphy incidental dialogue #1 (FG Dia0), English
 All: ◰
 
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Murphy | To swim, use `Analog`. | To dive, press `Z`. | To resurface, press `A`.
 
-### FG, Murphy stone #1 (FG Stone0), English
+### Murphy stone #1 (FG Stone0), English
 All: ◰
 
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Murphy | Grab the blue lums. | They're full of air.
 
-### FG, Murphy stone #2 (FG Stone1), English
+### Murphy stone #2 (FG Stone1), English
 All: ◰
 
 Speaker | Line #1
 --:|--:
 Murphy | Swimming not advised.
 
-### FG, Murphy stone #3 (FG Stone2), English
+### Murphy stone #3 (FG Stone2), English
 All: ◰
 
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Murphy | If you need energy, | collect some red lums.
 
-### FG, Globox's children's incidental dialogue #1 (FG Dia1), English
+### Globox's children's incidental dialogue #1 (FG Dia1), English
 All: ◰
 
 Speaker | Line #1 | Line #2
 --:|--:|:--
 Kids | Hurry up, Rayman! We | want our daddy back!
 
-### FG, Murphy stone #4 (FG Stone3), English
+### Murphy stone #4 (FG Stone3), English
 All: ◰
 
 Speaker | Line #1 | Line #2 | Line #3
