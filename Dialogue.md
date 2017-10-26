@@ -19,6 +19,7 @@ The numbering of cuts/dialogues is not final in any way. It couldn't be less fin
 10. ~~[MH: The Menhir Hills (first visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#mh-the-menhir-hills-first-visit)~~
 11. ~~[MoA: The Marshes of Awakening (second visit)](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#moa-the-marshes-of-awakening-second-visit)~~
 12. ~~[CoBD: The Cave of Bad Dreams](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#cobd-the-cave-of-bad-dreams)~~
+99. [Lore Screen](https://github.com/YoshiRulz/Rayman2-TAS-scripts/wiki/Dialogue#lore-screen)
 
 
 
@@ -426,3 +427,29 @@ All: ◰
 Speaker | Line #1 | Line #2 | Line #3
 --:|--:|:--|:--
 Teensie | Break the cages. Their | energy will make you | less vulnerable.
+
+## Lore Screen
+### English
+Polokus' name is misspelled as "Polukus" in every instance except on page 15. These remain in the table, but are unmarked for brevity.
+
+Page | Text
+--:|:--
+1 | **Yellow lums** are the 1000 fragments of the Heart of the World broken by  the **Pirates**. [sic] They contain universal knowledge. The more you gather, the more you will learn. You can access the secrets of the world by pressing `L`.
+2 | First, you must know that the universe is made of energy. Everything that moves around you, everything that lives and thinks is given life by the tiny magical lights which we call... **"lums"**.
+3 | There are 4 types of **lums**. The most important are the **yellow lums**. There are 1000 of them. The **yellow lums** give knowledge to those who gather them and can also open doors into unknown places...
+4 | The **red lums** are full of vital energy. They can prolong your life. **Pirates** love them. Destroy them and you can take all the **red lums** which they have stolen for yourself.
+5 | **Purple lums** assure the cohesion of the world. Without them, nothing would be solid or visible. With your magic fist, you can jump through the air and grab one after another.
+6 | **Blue lums** contain the first breath. They are the origin of all life. Each creature receives at birth his blue lums and keeps them until the day they die.
+7 | One day, the **lums** focused their energy into thought, and their consciousness brought to life a strange and marvellous [sic] creature **Polukus**. His power is such that his smallest dream or desire becomes reality.
+8 | **Polukus** decided to use his powers to bring people to the world. He began with the magical beings, and dreamed up the **Fairies**. They are his emissaries. After the first **4 lums**, they made the **silver lums** which give you your special powers.
+9 | **Polukus** then created the **Teensies**. Their role is to unveil all the roads in the world. They know every secret passage and can lead you to the **Hall of Doors**, where all paths eventually come together.
+10 | Next, he created the simpler creatures, the people. First came **Clark**. His incredible strength proved very useful in carving the landscape, to fold hills into the monotonous plains and to deviate the too-impetuous rivers.
+11 | After, came the adorable **Globox** and his family. [sic] Aren't they cute? The wise sages don't know what **Polukus** had in mind when creating them, but he truly used his sense of humor for inspiration.
+12 | **Polukus** finished his creative efforts by conceiving a multitude of fantastic creatures, like **Murfy** [sic], the flying one-volume encyclopedia, or the horrible **Eig**, who spends his time getting drunk on strange brews fermented in the depths of the marshes.
+13 | Unfortunately, **Polukus** couldn't control all of his creations. His nightmares and negative thoughts gave birth to their own peculiar beasts. So, be careful not to meet up with them. [sic] and avoid any nightmares you might meet in your journeys.
+14 | After having created all the creatures who live in this world, a herder task remained: creating time. So, **Polukus** went to the place where all the gods of all the worlds meet, and together they set about dreaming up the future.
+15 | To be warned of any problems that might occur, **Polokus** sent **magic masks** to the four corners of the world. Before leaving, he explained to the **Fairies** that reuniting all 4 **masks** would be all it would take to bring him back.
+16 | Since he didn't want to be called back by just anybody, **Polukus** created fierce **guardians** to protect the **masks**, giving them all hidden weaknesses that only a true warrior could discover and use...
+17 | The period immediately following **Polukus**'s [sic] departure was a time of wonder. The people learned to speak and love nature. A wind of freedom blew through all their souls. Everything was in harmony. [sic] Until the **Pirates** landed...
+18 | As you know, the **Pirates** broke the **Heart of the World** into pieces. They want to make us all slaves and keep all the riches to themselves. They are soulless monsters, good at only one thing: stealing our dreams that they will never share.
+19 | You must wake **Polukus**! Only he can help you defeat the **Pirates**. So, unite the **4 masks** as quickly as you can, otherwise the world as we know it will be forever doomed to bathe in pain and suffering.
